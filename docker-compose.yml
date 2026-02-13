@@ -1,0 +1,62 @@
+services:
+  mysql-master:
+    image: mysql:8.0
+    container_name: mysql-master
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+      MYSQL_DATABASE: sandbox
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./master/my.cnf:/etc/mysql/my.cnf
+      - master_data:/var/lib/mysql
+    networks:
+      - mysql-net
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-proot123"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  mysql-slave-1:
+    image: mysql:8.0
+    container_name: mysql-slave-1
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+      MYSQL_DATABASE: sandbox
+    ports:
+      - "3307:3306"
+    volumes:
+      - ./slave/my.cnf:/etc/mysql/my.cnf
+      - slave1_data:/var/lib/mysql
+    networks:
+      - mysql-net
+    depends_on:
+      mysql-master:
+        condition: service_healthy
+
+  mysql-slave-2:
+    image: mysql:8.0
+    container_name: mysql-slave-2
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+      MYSQL_DATABASE: sandbox
+    ports:
+      - "3308:3306"
+    volumes:
+      - ./slave/slave2.cnf:/etc/mysql/my.cnf
+      - slave2_data:/var/lib/mysql
+    networks:
+      - mysql-net
+    depends_on:
+      mysql-master:
+        condition: service_healthy
+
+volumes:
+  master_data:
+  slave1_data:
+  slave2_data:
+
+networks:
+  mysql-net:
+    driver: bridge
