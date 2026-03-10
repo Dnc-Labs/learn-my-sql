@@ -9,7 +9,7 @@ Dự án học MySQL chuyên sâu — tập trung Index & Tối ưu Database, d�
 - Module 1: InnoDB Fundamentals — **DONE**
 - Module 2: B-Tree Index — **DONE**
 - Module 3: Advanced Index Types — **DONE**
-- Module 4: EXPLAIN & Execution Plan — **DONE** (3/6 bài)
+- Module 4: EXPLAIN & Execution Plan — **DONE** (5/6 bài)
 - Module 5–12: Chưa bắt đầu
 
 ## Project Structure
