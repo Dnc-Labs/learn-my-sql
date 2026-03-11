@@ -9,7 +9,7 @@ Dự án học MySQL chuyên sâu — tập trung Index & Tối ưu Database, d�
 - Module 1: InnoDB Fundamentals — **DONE**
 - Module 2: B-Tree Index — **DONE**
 - Module 3: Advanced Index Types — **DONE**
-- Module 4: EXPLAIN & Execution Plan — **DONE** (5/6 bài)
+- Module 4: EXPLAIN & Execution Plan — **DONE**
 - Module 5–12: Chưa bắt đầu
 
 ## Project Structure
@@ -58,6 +58,7 @@ Mỗi bài viết theo cấu trúc:
 4. **Kết luận / Tổng kết**
 
 ### Phong cách giảng dạy
+- **Dạy tương tác từng bước** — KHÔNG dump cả bài docs ra một lần. Giải thích concept → cho chạy SQL → hỏi đáp → rồi mới sang bước tiếp. Sau khi học xong toàn bộ bài, mới tổng hợp lại thành file `.md` trong `docs/`
 - **Hands-on first** — chạy SQL trên Docker thật, không chỉ đọc lý thuyết
 - Dùng **ASCII diagrams** và **boxes** (`┌─┐│└─┘`) minh họa cấu trúc dữ liệu, flow
 - Dùng **bảng so sánh** (markdown table) để highlight sự khác biệt
