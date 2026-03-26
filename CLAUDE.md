@@ -10,7 +10,7 @@ Dự án học MySQL chuyên sâu — tập trung Index & Tối ưu Database, d�
 - Module 2: B-Tree Index — **DONE**
 - Module 3: Advanced Index Types — **DONE**
 - Module 4: EXPLAIN & Execution Plan — **DONE**
-- Module 5: Query Optimization — **Đang học** (4/6 bài)
+- Module 5: Query Optimization — **Đang học** (5/6 bài)
 - Module 6–12: Chưa bắt đầu
 
 ## Project Structure
